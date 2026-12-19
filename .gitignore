@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime working directories (keep examples/ tracked)
+/input/
+/output/
+/cache/
+/review/
+
+# Media files (prevent accidental commits of recordings)
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.mkv
+*.mov
+*.flac
+*.ogg
+*.webm

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "audio-to-subtitle"
+version = "0.1.0"
+description = "General-purpose, human-and-agent-friendly audio/video transcription, confidence review, layered glossary memory, forced alignment, and SRT/VTT export."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "stable-ts>=2.17",
+    "faster-whisper>=1.0",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+audio-to-subtitle = "audio_to_subtitle.cli:main"
+a2s = "audio_to_subtitle.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/audio_to_subtitle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

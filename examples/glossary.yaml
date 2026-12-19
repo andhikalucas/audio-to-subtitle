@@ -1,0 +1,17 @@
+# Example domain glossary for audio-to-subtitle (a2s).
+# Copy to ~/.config/audio-to-subtitle/profiles/<name>.yaml or ./glossary.yaml.
+
+terms:
+  - FastAPI
+  - PostgreSQL
+  - Kubernetes
+  - CI/CD
+  - OpenTelemetry
+
+replacements:
+  - pattern: fast API
+    replace: FastAPI
+  - pattern: postgress
+    replace: PostgreSQL
+  - pattern: kubernetis
+    replace: Kubernetes
