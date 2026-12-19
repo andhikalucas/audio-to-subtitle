@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "General-purpose, human-and-agent-friendly audio/video transcription, confidence review, layered glossary memory, forced alignment, and SRT/VTT export."
 readme = "README.md"
 license = { file = "LICENSE" }
+authors = [{ name = "Nicholas Andhika Lucas" }]
 requires-python = ">=3.10"
 dependencies = [
     "stable-ts>=2.17",
